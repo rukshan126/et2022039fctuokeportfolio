@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications & Courses</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style2.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>My Certifications</h1>
+        <p>Professional Courses & Achievements</p>
+    </header>
+
+    <section class="certification-container">
+
+
+        <div class="card">
+            <img src="./myimage/certifi1.jpeg" alt="Certificate 1">
+            <div class="content">
+                <h2>English Deploma Certification</h2>
+                <p><strong>Course Name:</strong>ENGLISH IN SEVEN BOXES</p>
+                <p><strong>Duration:</strong> 7 Months</p>
+                <p><strong>Completed:</strong> 2025</p>
+                <p>Learned grammar,spoken,vocabulary and english language to cover seven boxes.</p>
+
+                <button onclick="openModal('./myimage/certifi1.jpeg')">See Certificate</button>
+            </div>
+        </div>
+
+        
+        <div class="card">
+            <img src="./myimage/certifi2.jpeg" alt="Certificate 2">
+            <div class="content">
+                <h2>Ms Office 2019 Certification</h2>
+                <p><strong>Institute:</strong>Royal ICT</p>
+                <p><strong>Duration:</strong> 3 Months</p>
+                <p><strong>Completed:</strong> 2024</p>
+                <p>Learned Word,Excel,Power point.....</p>
+
+                <button onclick="openModal('./myimage/certifi2.jpeg')">See Certificate</button>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="extra-image-section">
+        <h2>Achievement Gallery</h2>
+
+        <div class="image-box">
+            <img src="./myimage/cer1.jpeg" alt="Extra Achievement">
+            <p>An image of receiving the Certificate.</p>
+        </div>
+    </section>
+
+
+
+
+    <div id="certificateModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script>
+        function openModal(imageSrc) {
+            document.getElementById("certificateModal").style.display = "flex";
+            document.getElementById("modalImage").src = imageSrc;
+        }
+
+        function closeModal() {
+            document.getElementById("certificateModal").style.display = "none";
+        }
+    </script>
+
+
+
+</body>
+
+
+</html>

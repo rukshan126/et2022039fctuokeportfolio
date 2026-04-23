@@ -1,0 +1,277 @@
+/* certifications.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    min-height:100vh;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+    color:#ddd;
+}
+
+/* Cards */
+.certification-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+    padding:30px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    overflow:hidden;
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.content{
+    padding:20px;
+}
+
+.content h2{
+    font-size:24px;
+    margin-bottom:15px;
+    color:#00eaff;
+}
+
+.content p{
+    font-size:15px;
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 20px;
+    border:none;
+    background:#00eaff;
+    color:#111;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#fff;
+}
+
+/* Modal */
+.modal{
+    display:none;
+    position:fixed;
+    z-index:999;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.modal-content{
+    max-width:90%;
+    max-height:90%;
+    border-radius:10px;
+}
+
+.close{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:40px;
+    color:white;
+    cursor:pointer;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+header h1{
+    font-size:30px;
+}
+
+header p{
+    font-size:16px;
+}
+
+.content h2{
+    font-size:20px;
+}
+
+.card img{
+    height:180px;
+}
+
+.certification-container{
+    padding:15px;
+    gap:20px;
+}
+
+button{
+    width:100%;
+}
+
+}
+
+
+/* Extra Image Section */
+.extra-image-section{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 30px;
+    text-align:center;
+}
+
+.extra-image-section h2{
+    font-size:28px;
+    margin-bottom:20px;
+    color:#00eaff;
+}
+
+/* Image container */
+.image-box{
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    backdrop-filter:blur(10px);
+}
+
+.image-box img{
+    width:100%;
+    max-width:700px;
+    height:auto;
+    
+    margin-bottom:15px;
+}
+
+.image-box p{
+    font-size:15px;
+    color:#ddd;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    .extra-image-section{
+        padding:20px 15px;
+    }
+
+    .extra-image-section h2{
+        font-size:22px;
+    }
+
+    .image-box{
+        padding:15px;
+    }
+
+}
+
+
+
+
+
+
+/* Reflection Section */
+.reflection-section {
+    padding: 60px 20px;
+    background: #f4f7ff;
+    font-family: Arial, sans-serif;
+}
+
+.reflection-section .container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.reflection-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #1e2a78;
+}
+
+/* Grid Layout */
+.reflection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Cards */
+.reflection-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.reflection-card:hover {
+    transform: translateY(-5px);
+}
+
+.reflection-card h3 {
+    color: #2b4eff;
+    margin-bottom: 10px;
+}
+.reflection-card h4 {
+    color:black;
+    margin-bottom: 10px;
+}
+
+.reflection-card p {
+    color: #444;
+    line-height: 1.6;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+    .reflection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reflection-section h2 {
+        font-size: 26px;
+    }
+
+    .reflection-card {
+        text-align: center;
+    }
+}
